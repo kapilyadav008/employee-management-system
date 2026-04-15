@@ -79,7 +79,14 @@ npm run dev
 
 ## 📸 Screenshots
 
-(Add screenshots here later)
+### 🔐 Login Page
+![Login](./screenshots/login.png)
+
+### 👨‍💼 Admin Dashboard
+![Admin Dashboard](./screenshots/admin-dashboard.png)
+
+### 👨‍💻 Employee Dashboard
+![Employee Dashboard](./screenshots/employee-dashboard.png)
 
 ---
 
